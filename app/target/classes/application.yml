@@ -1,0 +1,72 @@
+spring:
+  application:
+    name: antipatterns-demo
+
+  datasource:
+    url: jdbc:sqlserver://sqlserver:1433;databaseName=TrainingDB;encrypt=false;trustServerCertificate=true
+    username: sa
+    password: ${SA_PASSWORD:Training@2024!}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+    # ╔══════════════════════════════════════════════════════════╗
+    # ║  ANTI-PATTERN : POOL DE CONNEXIONS SOUS-DIMENSIONNÉ    ║
+    # ║  3 connexions max pour une app qui reçoit 50+ threads  ║
+    # ║  En production : prévoir min 10-20 connexions          ║
+    # ╚══════════════════════════════════════════════════════════╝
+    hikari:
+      maximum-pool-size: 3          # ⚠️ BEAUCOUP trop petit
+      minimum-idle: 1
+      connection-timeout: 10000     # 10s avant d'échouer (timeout.acquisitionTimeMs)
+      idle-timeout: 30000
+      max-lifetime: 60000
+      pool-name: AntiPatternPool
+      # Leak detection : log si une connexion est tenue > 5s
+      leak-detection-threshold: 5000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false                 # true = trop verbeux avec N+1, à activer manuellement
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.SQLServerDialect
+        jdbc:
+          batch_size: 50
+    open-in-view: false
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics,env,loggers
+  endpoint:
+    health:
+      show-details: always
+    prometheus:
+      enabled: true
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+    tags:
+      application: ${spring.application.name}
+      env: training
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+      percentiles:
+        http.server.requests: 0.5,0.75,0.90,0.95,0.99
+
+logging:
+  level:
+    root: INFO
+    com.training.demo: DEBUG
+    org.hibernate.SQL: WARN
+    com.zaxxer.hikari: DEBUG
+    com.zaxxer.hikari.pool: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} traceId=%X{traceId} spanId=%X{spanId} - %msg%n"
