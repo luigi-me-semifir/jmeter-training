@@ -1,0 +1,56 @@
+# ═══════════════════════════════════════════════════════════════
+# OpenTelemetry Collector
+# Rôle : Recevoir les traces de l'app → les transmettre à Tempo
+# ═══════════════════════════════════════════════════════════════
+
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317   # Reçoit les traces de l'app Java (OTel agent)
+      http:
+        endpoint: 0.0.0.0:4318
+
+processors:
+  batch:
+    timeout: 1s
+    send_batch_size: 1024
+
+  # Enrichit les traces avec des attributs supplémentaires
+  resource:
+    attributes:
+      - key: deployment.environment
+        value: training
+        action: insert
+
+  # Filtre les traces de liveness/readiness pour réduire le bruit
+  filter/healthcheck:
+    error_mode: ignore
+    traces:
+      span:
+        - 'attributes["http.target"] == "/actuator/health"'
+        - 'attributes["url.path"] == "/actuator/health"'
+
+exporters:
+  # Exporte vers Tempo (backend de stockage des traces)
+  otlp/tempo:
+    endpoint: tempo:4317
+    tls:
+      insecure: true
+
+  # Log les traces en debug (utile pour valider la config)
+  logging:
+    verbosity: basic
+    sampling_initial: 5
+    sampling_thereafter: 200
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [resource, filter/healthcheck, batch]
+      exporters: [otlp/tempo]
+
+  telemetry:
+    logs:
+      level: warn

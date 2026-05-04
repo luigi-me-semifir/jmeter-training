@@ -1,0 +1,37 @@
+# ═══════════════════════════════════════════════════════════════
+# Prometheus - Configuration de scraping
+# Collecte les métriques depuis :
+#   - L'application Spring Boot (actuator/prometheus)
+#   - Le collecteur OTel (ses propres métriques)
+#   - Prometheus lui-même
+# ═══════════════════════════════════════════════════════════════
+
+global:
+  scrape_interval:     5s    # Fréquence de collecte (5s pour voir les changements rapidement)
+  evaluation_interval: 5s
+  scrape_timeout:      4s
+
+  external_labels:
+    monitor: 'jmeter-training'
+    env: 'training'
+
+scrape_configs:
+
+  # ─── Application Spring Boot (anti-patterns) ─────────────────
+  - job_name: 'antipatterns-demo'
+    static_configs:
+      - targets: ['app:8080']
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 5s
+
+  # ─── OTel Collector ──────────────────────────────────────────
+  - job_name: 'otel-collector'
+    static_configs:
+      - targets: ['otel-collector:8888']
+    scrape_interval: 15s
+
+  # ─── Prometheus lui-même ─────────────────────────────────────
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+    scrape_interval: 30s

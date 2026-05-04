@@ -1,0 +1,717 @@
+2026-05-04 10:03:13,035 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-05-04 10:03:13,078 INFO o.a.j.JMeter: Loading user properties from: C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\bin\user.properties
+2026-05-04 10:03:13,102 INFO o.a.j.JMeter: Loading system properties from: C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\bin\system.properties
+2026-05-04 10:03:13,108 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: Version 5.6.3
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: java.version=21.0.4
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: os.name=Windows 11
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: os.arch=amd64
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: os.version=10.0
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: java.awt.headless=null
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-05-04 10:03:13,109 INFO o.a.j.JMeter: Available Processors =8
+2026-05-04 10:03:13,120 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-05-04 10:03:13,120 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-05-04 10:03:13,121 INFO o.a.j.JMeter: JMeterHome=C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3
+2026-05-04 10:03:13,121 INFO o.a.j.JMeter: user.dir  =C:\Users\LuigiMenez\Cours\Jmeter_avance\jmeter-training\jmeter-training
+2026-05-04 10:03:13,121 INFO o.a.j.JMeter: PWD       =C:\Users\LuigiMenez\Cours\Jmeter_avance\jmeter-training\jmeter-training
+2026-05-04 10:03:13,127 INFO o.a.j.JMeter: IP: 10.104.210.208 Name: SMF-LUME FullName: SMF-LUME
+2026-05-04 10:03:13,146 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2026-05-04 10:03:13,407 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2026-05-04 10:03:16,027 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter.pack-listener-1.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,396 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-prometheus-plugin-0.7.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,412 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\mysql-connector-j-9.1.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,793 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,890 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,969 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter.pack-listener-1.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,979 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-prometheus-plugin-0.7.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,981 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\mysql-connector-j-9.1.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,984 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:16,986 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:03:17,088 INFO o.j.r.JARSourceHTTP: Requesting https://jmeter-plugins.org/repo/?installID=windows_11-2fe01ac48e0d45bf2480dd430e67cb15-gui
+2026-05-04 10:03:18,395 INFO o.a.j.JMeterGuiLauncher: Loading file: .\jmeter\test-plan.jmx
+2026-05-04 10:03:18,398 INFO o.a.j.s.FileServer: Default base='C:\Users\LuigiMenez\Cours\Jmeter_avance\jmeter-training\jmeter-training'
+2026-05-04 10:03:18,400 INFO o.a.j.s.FileServer: Set new base='C:\Users\LuigiMenez\Cours\Jmeter_avance\jmeter-training\jmeter-training\.\jmeter'
+2026-05-04 10:03:18,835 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-05-04 10:03:18,881 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-05-04 10:03:18,890 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-05-04 10:03:18,896 INFO o.a.j.s.SaveService: Loading file: .\jmeter\test-plan.jmx
+2026-05-04 10:03:19,235 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-04 10:03:19,235 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-04 10:03:19,235 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-04 10:03:19,235 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-04 10:03:19,235 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-05-04 10:03:19,235 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-05-04 10:03:19,298 INFO o.j.r.PluginManager: Plugins Status: [jmeter.pack-listener=1.7, jpgc-perfmon=2.1, jpgc-plugins-manager=1.10, jmeter-prometheus=0.7.1, jmeter-core=5.6.3, jmeter-ftp=5.6.3, jmeter-http=5.6.3, jmeter-jdbc=5.6.3, jmeter-jms=5.6.3, jmeter-junit=5.6.3, jmeter-java=5.6.3, jmeter-ldap=5.6.3, jmeter-mail=5.6.3, jmeter-mongodb=5.6.3, jmeter-native=5.6.3, jmeter-tcp=5.6.3, jmeter-components=5.6.3]
+2026-05-04 10:03:19,300 INFO o.j.r.PluginManagerMenuItem: Plugins Manager has upgrades: [jpgc-plugins-manager]
+2026-05-04 10:03:19,300 WARN o.j.r.p.PluginSuggester: Plugins Manager were unable to find plugins to satisfy Test Plan requirements. To help improve, please report following list to https://jmeter-plugins.org/support/: [ActiveThreadsGui, TransactionsPerSecondGui]
+2026-05-04 10:03:19,425 INFO o.a.j.s.FileServer: Set new base='C:\Users\LuigiMenez\Cours\Jmeter_avance\jmeter-training\jmeter-training\.\jmeter'
+2026-05-04 10:03:19,982 ERROR o.a.j.g.GuiPackage: Could not get GUI for org.apache.jmeter.reporters.ResultCollector@9450d70d
+java.lang.ClassNotFoundException: ActiveThreadsGui
+	at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Class.java:421) ~[?:?]
+	at java.base/java.lang.Class.forName(Class.java:412) ~[?:?]
+	at org.apache.jmeter.gui.GuiPackage.getGui(GuiPackage.java:236) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.tree.JMeterTreeModel.addComponent(JMeterTreeModel.java:160) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.tree.JMeterTreeModel.addSubTree(JMeterTreeModel.java:131) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.tree.JMeterTreeModel.addSubTree(JMeterTreeModel.java:123) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.GuiPackage.addSubTree(GuiPackage.java:555) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.action.Load.insertLoadedTree(Load.java:201) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.action.Load.insertLoadedTree(Load.java:237) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeterGuiLauncher.loadFile(JMeterGuiLauncher.kt:143) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeterGuiLauncher.access$loadFile(JMeterGuiLauncher.kt:47) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeterGuiLauncher$loadFile$1.invokeSuspend(JMeterGuiLauncher.kt) ~[ApacheJMeter_core.jar:5.6.3]
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33) ~[kotlin-stdlib-1.9.22.jar:1.9.22-release-704]
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108) ~[kotlinx-coroutines-core-jvm-1.7.3.jar:?]
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) [?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) [?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) [?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:117) ~[?:?]
+	at java.desktop/java.awt.WaitDispatchSupport$2.run(WaitDispatchSupport.java:191) ~[?:?]
+	at java.desktop/java.awt.WaitDispatchSupport$4.run(WaitDispatchSupport.java:236) ~[?:?]
+	at java.desktop/java.awt.WaitDispatchSupport$4.run(WaitDispatchSupport.java:234) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319) [?:?]
+	at java.desktop/java.awt.WaitDispatchSupport.enter(WaitDispatchSupport.java:234) ~[?:?]
+	at java.desktop/java.awt.Dialog.show(Dialog.java:1079) ~[?:?]
+	at java.desktop/java.awt.Component.show(Component.java:1728) ~[?:?]
+	at java.desktop/java.awt.Component.setVisible(Component.java:1675) ~[?:?]
+	at java.desktop/java.awt.Window.setVisible(Window.java:1036) ~[?:?]
+	at java.desktop/java.awt.Dialog.setVisible(Dialog.java:1015) ~[?:?]
+	at org.apache.jmeter.SplashScreen.lambda$showScreen$0(SplashScreen.java:95) ~[ApacheJMeter_core.jar:5.6.3]
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-05-04 10:03:19,994 ERROR o.a.j.JMeterGuiLauncher: Failure loading test file
+java.lang.NullPointerException: Cannot invoke "org.apache.jmeter.gui.JMeterGUIComponent.clearGui()" because "guicomp" is null
+	at org.apache.jmeter.gui.tree.JMeterTreeModel.addComponent(JMeterTreeModel.java:161) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.tree.JMeterTreeModel.addSubTree(JMeterTreeModel.java:131) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.tree.JMeterTreeModel.addSubTree(JMeterTreeModel.java:123) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.GuiPackage.addSubTree(GuiPackage.java:555) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.action.Load.insertLoadedTree(Load.java:201) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.gui.action.Load.insertLoadedTree(Load.java:237) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeterGuiLauncher.loadFile(JMeterGuiLauncher.kt:143) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeterGuiLauncher.access$loadFile(JMeterGuiLauncher.kt:47) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeterGuiLauncher$loadFile$1.invokeSuspend(JMeterGuiLauncher.kt) ~[ApacheJMeter_core.jar:5.6.3]
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33) ~[kotlin-stdlib-1.9.22.jar:1.9.22-release-704]
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108) ~[kotlinx-coroutines-core-jvm-1.7.3.jar:?]
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) [?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) [?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) [?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:117) ~[?:?]
+	at java.desktop/java.awt.WaitDispatchSupport$2.run(WaitDispatchSupport.java:191) ~[?:?]
+	at java.desktop/java.awt.WaitDispatchSupport$4.run(WaitDispatchSupport.java:236) ~[?:?]
+	at java.desktop/java.awt.WaitDispatchSupport$4.run(WaitDispatchSupport.java:234) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319) [?:?]
+	at java.desktop/java.awt.WaitDispatchSupport.enter(WaitDispatchSupport.java:234) ~[?:?]
+	at java.desktop/java.awt.Dialog.show(Dialog.java:1079) ~[?:?]
+	at java.desktop/java.awt.Component.show(Component.java:1728) ~[?:?]
+	at java.desktop/java.awt.Component.setVisible(Component.java:1675) ~[?:?]
+	at java.desktop/java.awt.Window.setVisible(Window.java:1036) ~[?:?]
+	at java.desktop/java.awt.Dialog.setVisible(Dialog.java:1015) ~[?:?]
+	at org.apache.jmeter.SplashScreen.lambda$showScreen$0(SplashScreen.java:95) ~[ApacheJMeter_core.jar:5.6.3]
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-05-04 10:03:19,995 ERROR o.a.j.u.JMeterUtils: java.lang.NullPointerException: Cannot invoke "org.apache.jmeter.gui.JMeterGUIComponent.clearGui()" because "guicomp" is null
+2026-05-04 10:05:24,197 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-05-04 10:05:24,197 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-05-04 10:05:24,197 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-05-04 10:05:24,200 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-05-04 10:05:24,200 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-05-04 10:05:24,247 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter.pack-listener-1.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:05:24,251 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-prometheus-plugin-0.7.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:05:24,255 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\mysql-connector-j-9.1.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:05:24,261 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:05:24,262 INFO o.a.j.r.ClassFinder: Will scan jar C:\Users\LuigiMenez\Dev\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-05-04 10:05:24,268 INFO o.a.j.r.ResultCollector: Folder at C:\Users\LuigiMenez\Cours\Jmeter_avance\jmeter-training\jmeter-training\results was created
+2026-05-04 10:05:24,278 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-05-04 10:05:24,279 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-05-04 10:05:24,279 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : setUp — Health Check 
+2026-05-04 10:05:24,279 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group setUp — Health Check.
+2026-05-04 10:05:24,280 INFO o.a.j.e.StandardJMeterEngine: Test will stop on error
+2026-05-04 10:05:24,280 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-05-04 10:05:24,282 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-05-04 10:05:24,282 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-05-04 10:05:24,284 INFO o.a.j.t.JMeterThread: Thread started: setUp — Health Check 1-1
+2026-05-04 10:05:24,290 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = SMF-LUME
+2026-05-04 10:05:24,295 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-05-04 10:05:24,295 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-05-04 10:05:24,296 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-05-04 10:05:24,296 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-05-04 10:05:24,296 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-05-04 10:05:24,360 INFO o.a.j.t.JMeterThread: Thread is done: setUp — Health Check 1-1
+2026-05-04 10:05:24,360 INFO o.a.j.t.JMeterThread: Thread finished: setUp — Health Check 1-1
+2026-05-04 10:05:24,361 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-05-04 10:05:24,404 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : [00] BASELINE — GET /api/products (sain)
+2026-05-04 10:05:24,405 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group [00] BASELINE — GET /api/products (sain).
+2026-05-04 10:05:24,405 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-04 10:05:24,405 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=10 ramp-up=30 delayedStart=false
+2026-05-04 10:05:24,406 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-1
+2026-05-04 10:05:24,409 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-05-04 10:05:24,409 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : [AP1] SQL SANS INDEX — GET /api/products/search
+2026-05-04 10:05:24,409 INFO o.a.j.e.StandardJMeterEngine: Starting 20 threads for group [AP1] SQL SANS INDEX — GET /api/products/search.
+2026-05-04 10:05:24,409 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-04 10:05:24,409 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=20 ramp-up=30 delayedStart=false
+2026-05-04 10:05:24,411 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-1
+2026-05-04 10:05:24,418 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-05-04 10:05:24,418 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : [AP2] N+1 QUERIES — GET /api/orders
+2026-05-04 10:05:24,419 INFO o.a.j.e.StandardJMeterEngine: Starting 5 threads for group [AP2] N+1 QUERIES — GET /api/orders.
+2026-05-04 10:05:24,419 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-04 10:05:24,419 INFO o.a.j.t.ThreadGroup: Starting thread group... number=3 threads=5 ramp-up=10 delayedStart=false
+2026-05-04 10:05:24,421 INFO o.a.j.t.JMeterThread: Thread started: [AP2] N+1 QUERIES — GET /api/orders 3-1
+2026-05-04 10:05:24,421 INFO o.a.j.t.ThreadGroup: Started thread group number 3
+2026-05-04 10:05:24,422 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 4 : [AP3] APPEL BLOQUANT — POST /api/payment
+2026-05-04 10:05:24,422 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group [AP3] APPEL BLOQUANT — POST /api/payment.
+2026-05-04 10:05:24,422 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-04 10:05:24,423 INFO o.a.j.t.ThreadGroup: Starting thread group... number=4 threads=50 ramp-up=60 delayedStart=false
+2026-05-04 10:05:24,428 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-1
+2026-05-04 10:05:24,450 INFO o.a.j.t.ThreadGroup: Started thread group number 4
+2026-05-04 10:05:24,450 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 5 : [AP4] FUITE MÉMOIRE — GET /api/stats
+2026-05-04 10:05:24,452 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group [AP4] FUITE MÉMOIRE — GET /api/stats.
+2026-05-04 10:05:24,452 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-04 10:05:24,452 INFO o.a.j.t.ThreadGroup: Starting thread group... number=5 threads=10 ramp-up=10 delayedStart=false
+2026-05-04 10:05:24,457 INFO o.a.j.t.ThreadGroup: Started thread group number 5
+2026-05-04 10:05:24,457 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 6 : [AP5] ERREURS INTERMITTENTES — GET /api/inventory
+2026-05-04 10:05:24,457 INFO o.a.j.e.StandardJMeterEngine: Starting 30 threads for group [AP5] ERREURS INTERMITTENTES — GET /api/inventory.
+2026-05-04 10:05:24,457 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-04 10:05:24,458 INFO o.a.j.t.ThreadGroup: Starting thread group... number=6 threads=30 ramp-up=30 delayedStart=false
+2026-05-04 10:05:24,472 INFO o.a.j.t.ThreadGroup: Started thread group number 6
+2026-05-04 10:05:24,473 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-05-04 10:05:24,480 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-1
+2026-05-04 10:05:24,487 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-1
+2026-05-04 10:05:25,481 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-2
+2026-05-04 10:05:25,489 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-2
+2026-05-04 10:05:25,628 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-2
+2026-05-04 10:05:25,913 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-2
+2026-05-04 10:05:26,426 INFO o.a.j.t.JMeterThread: Thread started: [AP2] N+1 QUERIES — GET /api/orders 3-2
+2026-05-04 10:05:26,454 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-3
+2026-05-04 10:05:26,489 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-3
+2026-05-04 10:05:26,827 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-3
+2026-05-04 10:05:27,021 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-05-04 10:05:27,022 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-05-04 10:05:27,405 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-2
+2026-05-04 10:05:27,411 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-3
+2026-05-04 10:05:27,481 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-4
+2026-05-04 10:05:27,491 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-4
+2026-05-04 10:05:28,026 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-4
+2026-05-04 10:05:28,424 INFO o.a.j.t.JMeterThread: Thread started: [AP2] N+1 QUERIES — GET /api/orders 3-3
+2026-05-04 10:05:28,481 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-5
+2026-05-04 10:05:28,493 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-5
+2026-05-04 10:05:28,910 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-4
+2026-05-04 10:05:29,227 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-5
+2026-05-04 10:05:29,480 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-6
+2026-05-04 10:05:29,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-6
+2026-05-04 10:05:30,408 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-3
+2026-05-04 10:05:30,411 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-5
+2026-05-04 10:05:30,425 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-6
+2026-05-04 10:05:30,425 INFO o.a.j.t.JMeterThread: Thread started: [AP2] N+1 QUERIES — GET /api/orders 3-4
+2026-05-04 10:05:30,479 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-7
+2026-05-04 10:05:30,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-7
+2026-05-04 10:05:31,481 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-8
+2026-05-04 10:05:31,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-8
+2026-05-04 10:05:31,626 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-7
+2026-05-04 10:05:31,911 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-6
+2026-05-04 10:05:32,426 INFO o.a.j.t.JMeterThread: Thread started: [AP2] N+1 QUERIES — GET /api/orders 3-5
+2026-05-04 10:05:32,481 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-9
+2026-05-04 10:05:32,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-9
+2026-05-04 10:05:32,826 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-8
+2026-05-04 10:05:33,407 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-4
+2026-05-04 10:05:33,411 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-7
+2026-05-04 10:05:33,482 INFO o.a.j.t.JMeterThread: Thread started: [AP4] FUITE MÉMOIRE — GET /api/stats 5-10
+2026-05-04 10:05:33,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-10
+2026-05-04 10:05:34,025 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-9
+2026-05-04 10:05:34,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-11
+2026-05-04 10:05:34,911 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-8
+2026-05-04 10:05:35,228 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-10
+2026-05-04 10:05:35,493 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-12
+2026-05-04 10:05:36,406 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-5
+2026-05-04 10:05:36,410 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-9
+2026-05-04 10:05:36,426 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-11
+2026-05-04 10:05:36,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-13
+2026-05-04 10:05:37,493 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-14
+2026-05-04 10:05:37,626 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-12
+2026-05-04 10:05:37,911 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-10
+2026-05-04 10:05:38,493 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-15
+2026-05-04 10:05:38,828 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-13
+2026-05-04 10:05:39,407 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-6
+2026-05-04 10:05:39,410 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-11
+2026-05-04 10:05:39,492 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-16
+2026-05-04 10:05:40,025 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-14
+2026-05-04 10:05:40,496 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-17
+2026-05-04 10:05:40,910 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-12
+2026-05-04 10:05:41,226 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-15
+2026-05-04 10:05:41,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-18
+2026-05-04 10:05:42,406 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-7
+2026-05-04 10:05:42,411 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-13
+2026-05-04 10:05:42,426 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-16
+2026-05-04 10:05:42,499 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-19
+2026-05-04 10:05:43,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-20
+2026-05-04 10:05:43,632 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-17
+2026-05-04 10:05:43,911 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-14
+2026-05-04 10:05:44,496 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-21
+2026-05-04 10:05:44,827 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-18
+2026-05-04 10:05:45,405 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-8
+2026-05-04 10:05:45,410 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-15
+2026-05-04 10:05:45,496 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-22
+2026-05-04 10:05:46,034 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-19
+2026-05-04 10:05:46,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-23
+2026-05-04 10:05:46,911 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-16
+2026-05-04 10:05:47,231 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-20
+2026-05-04 10:05:47,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-24
+2026-05-04 10:05:48,406 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-9
+2026-05-04 10:05:48,411 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-17
+2026-05-04 10:05:48,435 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-21
+2026-05-04 10:05:48,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-25
+2026-05-04 10:05:49,495 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-26
+2026-05-04 10:05:49,634 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-22
+2026-05-04 10:05:49,910 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-18
+2026-05-04 10:05:50,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-27
+2026-05-04 10:05:50,836 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-23
+2026-05-04 10:05:51,407 INFO o.a.j.t.JMeterThread: Thread started: [00] BASELINE — GET /api/products (sain) 1-10
+2026-05-04 10:05:51,412 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-19
+2026-05-04 10:05:51,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-28
+2026-05-04 10:05:52,039 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-24
+2026-05-04 10:05:52,494 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-29
+2026-05-04 10:05:52,911 INFO o.a.j.t.JMeterThread: Thread started: [AP1] SQL SANS INDEX — GET /api/products/search 2-20
+2026-05-04 10:05:53,238 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-25
+2026-05-04 10:05:53,491 INFO o.a.j.t.JMeterThread: Thread started: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-30
+2026-05-04 10:05:54,438 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-26
+2026-05-04 10:05:55,665 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-27
+2026-05-04 10:05:56,841 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-28
+2026-05-04 10:05:58,042 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-29
+2026-05-04 10:05:59,242 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-30
+2026-05-04 10:06:00,443 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-31
+2026-05-04 10:06:01,644 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-32
+2026-05-04 10:06:02,846 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-33
+2026-05-04 10:06:04,044 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-34
+2026-05-04 10:06:05,244 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-35
+2026-05-04 10:06:06,444 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-36
+2026-05-04 10:06:07,644 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-37
+2026-05-04 10:06:08,843 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-38
+2026-05-04 10:06:10,044 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-39
+2026-05-04 10:06:11,244 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-40
+2026-05-04 10:06:12,443 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-41
+2026-05-04 10:06:13,644 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-42
+2026-05-04 10:06:14,844 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-43
+2026-05-04 10:06:16,044 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-44
+2026-05-04 10:06:17,246 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-45
+2026-05-04 10:06:18,446 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-46
+2026-05-04 10:06:19,649 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-47
+2026-05-04 10:06:20,854 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-48
+2026-05-04 10:06:22,053 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-49
+2026-05-04 10:06:23,254 INFO o.a.j.t.JMeterThread: Thread started: [AP3] APPEL BLOQUANT — POST /api/payment 4-50
+2026-05-04 10:08:38,973 INFO o.a.j.g.a.Start: Stopping test
+2026-05-04 10:08:39,002 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-1
+2026-05-04 10:08:39,003 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-1 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,004 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-5
+2026-05-04 10:08:39,004 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-5 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,006 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-10
+2026-05-04 10:08:39,006 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-1
+2026-05-04 10:08:39,006 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-10 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,006 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-5
+2026-05-04 10:08:39,007 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-7
+2026-05-04 10:08:39,007 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-7 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,007 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-3
+2026-05-04 10:08:39,007 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-3 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,008 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-8
+2026-05-04 10:08:39,008 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-8 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,008 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-10
+2026-05-04 10:08:39,008 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-6
+2026-05-04 10:08:39,008 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-6 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,009 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-9
+2026-05-04 10:08:39,009 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-9 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,009 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-8
+2026-05-04 10:08:39,009 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-4
+2026-05-04 10:08:39,009 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-4 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,009 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-9
+2026-05-04 10:08:39,009 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-6
+2026-05-04 10:08:39,010 INFO o.a.j.t.JMeterThread: Stopping: [00] BASELINE — GET /api/products (sain) 1-2
+2026-05-04 10:08:39,010 WARN o.a.j.t.JMeterThread: Interrupting: [00] BASELINE — GET /api/products (sain) 1-2 sampler: GET /api/products?page={PAGE_NUM}&size=20
+2026-05-04 10:08:39,009 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-7
+2026-05-04 10:08:39,011 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-6
+2026-05-04 10:08:39,011 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-4
+2026-05-04 10:08:39,011 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-6 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,010 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-3
+2026-05-04 10:08:39,012 INFO o.a.j.t.JMeterThread: Thread finished: [00] BASELINE — GET /api/products (sain) 1-2
+2026-05-04 10:08:39,012 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-11
+2026-05-04 10:08:39,012 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-11 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,013 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-6
+2026-05-04 10:08:39,013 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-2
+2026-05-04 10:08:39,013 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-2 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,013 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-7
+2026-05-04 10:08:39,014 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-7 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,014 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-11
+2026-05-04 10:08:39,014 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-12
+2026-05-04 10:08:39,014 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-12 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,015 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-19
+2026-05-04 10:08:39,015 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-19 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,015 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-12
+2026-05-04 10:08:39,015 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-2
+2026-05-04 10:08:39,015 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-13
+2026-05-04 10:08:39,016 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-13 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,016 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-17
+2026-05-04 10:08:39,016 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-17 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,016 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-7
+2026-05-04 10:08:39,017 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-13
+2026-05-04 10:08:39,017 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-19
+2026-05-04 10:08:39,017 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-9
+2026-05-04 10:08:39,017 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-9 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,018 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-17
+2026-05-04 10:08:39,018 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-4
+2026-05-04 10:08:39,018 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-4 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,019 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-9
+2026-05-04 10:08:39,020 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-15
+2026-05-04 10:08:39,020 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-15 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,020 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-4
+2026-05-04 10:08:39,021 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-3
+2026-05-04 10:08:39,021 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-3 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,021 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-10
+2026-05-04 10:08:39,021 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-10 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,021 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-5
+2026-05-04 10:08:39,021 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-5 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,022 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-1
+2026-05-04 10:08:39,022 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-15
+2026-05-04 10:08:39,022 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-1 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,023 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-3
+2026-05-04 10:08:39,023 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-5
+2026-05-04 10:08:39,023 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-10
+2026-05-04 10:08:39,028 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-20
+2026-05-04 10:08:39,029 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-20 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,029 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-1
+2026-05-04 10:08:39,031 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-8
+2026-05-04 10:08:39,031 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-20
+2026-05-04 10:08:39,031 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-8 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,033 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-16
+2026-05-04 10:08:39,033 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-8
+2026-05-04 10:08:39,034 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-16 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,037 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-16
+2026-05-04 10:08:39,037 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-18
+2026-05-04 10:08:39,037 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-18 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,037 INFO o.a.j.t.JMeterThread: Stopping: [AP1] SQL SANS INDEX — GET /api/products/search 2-14
+2026-05-04 10:08:39,037 WARN o.a.j.t.JMeterThread: Interrupting: [AP1] SQL SANS INDEX — GET /api/products/search 2-14 sampler: GET /api/products/search?term=electronics
+2026-05-04 10:08:39,038 INFO o.a.j.t.JMeterThread: Stopping: [AP2] N+1 QUERIES — GET /api/orders 3-1
+2026-05-04 10:08:39,038 WARN o.a.j.t.JMeterThread: Interrupting: [AP2] N+1 QUERIES — GET /api/orders 3-1 sampler: GET /api/orders (N+1 queries)
+2026-05-04 10:08:39,039 INFO o.a.j.t.JMeterThread: Stopping: [AP2] N+1 QUERIES — GET /api/orders 3-5
+2026-05-04 10:08:39,039 WARN o.a.j.t.JMeterThread: Interrupting: [AP2] N+1 QUERIES — GET /api/orders 3-5 sampler: GET /api/orders (N+1 queries)
+2026-05-04 10:08:39,039 INFO o.a.j.t.JMeterThread: Stopping: [AP2] N+1 QUERIES — GET /api/orders 3-2
+2026-05-04 10:08:39,039 WARN o.a.j.t.JMeterThread: Interrupting: [AP2] N+1 QUERIES — GET /api/orders 3-2 sampler: GET /api/orders (N+1 queries)
+2026-05-04 10:08:39,039 INFO o.a.j.t.JMeterThread: Thread finished: [AP2] N+1 QUERIES — GET /api/orders 3-1
+2026-05-04 10:08:39,039 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-14
+2026-05-04 10:08:39,039 INFO o.a.j.t.JMeterThread: Thread finished: [AP1] SQL SANS INDEX — GET /api/products/search 2-18
+2026-05-04 10:08:39,039 INFO o.a.j.t.JMeterThread: Stopping: [AP2] N+1 QUERIES — GET /api/orders 3-3
+2026-05-04 10:08:39,040 WARN o.a.j.t.JMeterThread: Interrupting: [AP2] N+1 QUERIES — GET /api/orders 3-3 sampler: GET /api/orders (N+1 queries)
+2026-05-04 10:08:39,041 INFO o.a.j.t.JMeterThread: Stopping: [AP2] N+1 QUERIES — GET /api/orders 3-4
+2026-05-04 10:08:39,041 WARN o.a.j.t.JMeterThread: Interrupting: [AP2] N+1 QUERIES — GET /api/orders 3-4 sampler: GET /api/orders (N+1 queries)
+2026-05-04 10:08:39,041 INFO o.a.j.t.JMeterThread: Thread finished: [AP2] N+1 QUERIES — GET /api/orders 3-3
+2026-05-04 10:08:39,041 INFO o.a.j.t.JMeterThread: Thread finished: [AP2] N+1 QUERIES — GET /api/orders 3-5
+2026-05-04 10:08:39,041 INFO o.a.j.t.JMeterThread: Thread finished: [AP2] N+1 QUERIES — GET /api/orders 3-2
+2026-05-04 10:08:39,042 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-27
+2026-05-04 10:08:39,043 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-27 sampler: POST /api/payment
+2026-05-04 10:08:39,043 INFO o.a.j.t.JMeterThread: Thread finished: [AP2] N+1 QUERIES — GET /api/orders 3-4
+2026-05-04 10:08:39,044 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-24
+2026-05-04 10:08:39,044 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-24 sampler: POST /api/payment
+2026-05-04 10:08:39,044 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-27
+2026-05-04 10:08:39,044 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-48
+2026-05-04 10:08:39,044 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-48 sampler: POST /api/payment
+2026-05-04 10:08:39,045 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-24
+2026-05-04 10:08:39,046 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-39
+2026-05-04 10:08:39,046 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-39 sampler: POST /api/payment
+2026-05-04 10:08:39,047 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-48
+2026-05-04 10:08:39,047 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-1
+2026-05-04 10:08:39,047 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-1 sampler: POST /api/payment
+2026-05-04 10:08:39,047 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-39
+2026-05-04 10:08:39,049 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-26
+2026-05-04 10:08:39,049 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-26 sampler: POST /api/payment
+2026-05-04 10:08:39,050 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-1
+2026-05-04 10:08:39,050 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-26
+2026-05-04 10:08:39,051 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-7
+2026-05-04 10:08:39,052 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-7 sampler: POST /api/payment
+2026-05-04 10:08:39,054 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-16
+2026-05-04 10:08:39,055 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-16 sampler: POST /api/payment
+2026-05-04 10:08:39,056 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-6
+2026-05-04 10:08:39,056 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-7
+2026-05-04 10:08:39,056 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-16
+2026-05-04 10:08:39,056 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-6 sampler: POST /api/payment
+2026-05-04 10:08:39,058 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-32
+2026-05-04 10:08:39,059 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-32 sampler: POST /api/payment
+2026-05-04 10:08:39,059 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-6
+2026-05-04 10:08:39,060 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-17
+2026-05-04 10:08:39,060 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-17 sampler: POST /api/payment
+2026-05-04 10:08:39,060 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-32
+2026-05-04 10:08:39,062 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-25
+2026-05-04 10:08:39,062 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-25 sampler: POST /api/payment
+2026-05-04 10:08:39,062 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-17
+2026-05-04 10:08:39,063 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-18
+2026-05-04 10:08:39,063 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-18 sampler: POST /api/payment
+2026-05-04 10:08:39,063 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-25
+2026-05-04 10:08:39,065 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-31
+2026-05-04 10:08:39,065 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-18
+2026-05-04 10:08:39,066 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-31 sampler: POST /api/payment
+2026-05-04 10:08:39,066 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-23
+2026-05-04 10:08:39,066 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-23 sampler: POST /api/payment
+2026-05-04 10:08:39,067 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-31
+2026-05-04 10:08:39,067 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-42
+2026-05-04 10:08:39,067 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-42 sampler: POST /api/payment
+2026-05-04 10:08:39,068 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-23
+2026-05-04 10:08:39,069 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-14
+2026-05-04 10:08:39,070 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-14 sampler: POST /api/payment
+2026-05-04 10:08:39,070 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-42
+2026-05-04 10:08:39,072 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-35
+2026-05-04 10:08:39,072 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-35 sampler: POST /api/payment
+2026-05-04 10:08:39,072 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-14
+2026-05-04 10:08:39,072 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-4
+2026-05-04 10:08:39,073 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-4 sampler: POST /api/payment
+2026-05-04 10:08:39,074 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-35
+2026-05-04 10:08:39,074 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-19
+2026-05-04 10:08:39,074 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-19 sampler: POST /api/payment
+2026-05-04 10:08:39,074 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-4
+2026-05-04 10:08:39,075 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-19
+2026-05-04 10:08:39,076 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-46
+2026-05-04 10:08:39,077 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-46 sampler: POST /api/payment
+2026-05-04 10:08:39,079 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-47
+2026-05-04 10:08:39,080 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-46
+2026-05-04 10:08:39,080 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-47 sampler: POST /api/payment
+2026-05-04 10:08:39,081 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-47
+2026-05-04 10:08:39,081 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-37
+2026-05-04 10:08:39,082 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-37 sampler: POST /api/payment
+2026-05-04 10:08:39,083 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-50
+2026-05-04 10:08:39,084 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-50 sampler: POST /api/payment
+2026-05-04 10:08:39,084 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-37
+2026-05-04 10:08:39,085 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-9
+2026-05-04 10:08:39,086 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-9 sampler: POST /api/payment
+2026-05-04 10:08:39,086 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-50
+2026-05-04 10:08:39,086 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-43
+2026-05-04 10:08:39,086 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-43 sampler: POST /api/payment
+2026-05-04 10:08:39,086 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-9
+2026-05-04 10:08:39,086 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-11
+2026-05-04 10:08:39,087 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-11 sampler: POST /api/payment
+2026-05-04 10:08:39,087 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-43
+2026-05-04 10:08:39,088 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-45
+2026-05-04 10:08:39,088 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-45 sampler: POST /api/payment
+2026-05-04 10:08:39,088 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-11
+2026-05-04 10:08:39,088 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-29
+2026-05-04 10:08:39,088 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-29 sampler: POST /api/payment
+2026-05-04 10:08:39,089 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-13
+2026-05-04 10:08:39,089 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-13 sampler: POST /api/payment
+2026-05-04 10:08:39,089 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-45
+2026-05-04 10:08:39,089 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-29
+2026-05-04 10:08:39,089 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-30
+2026-05-04 10:08:39,089 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-30 sampler: POST /api/payment
+2026-05-04 10:08:39,090 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-13
+2026-05-04 10:08:39,090 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-22
+2026-05-04 10:08:39,090 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-22 sampler: POST /api/payment
+2026-05-04 10:08:39,090 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-30
+2026-05-04 10:08:39,090 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-34
+2026-05-04 10:08:39,090 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-34 sampler: POST /api/payment
+2026-05-04 10:08:39,092 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-38
+2026-05-04 10:08:39,092 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-38 sampler: POST /api/payment
+2026-05-04 10:08:39,092 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-22
+2026-05-04 10:08:39,092 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-2
+2026-05-04 10:08:39,092 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-34
+2026-05-04 10:08:39,092 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-2 sampler: POST /api/payment
+2026-05-04 10:08:39,095 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-38
+2026-05-04 10:08:39,099 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-21
+2026-05-04 10:08:39,099 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-21 sampler: POST /api/payment
+2026-05-04 10:08:39,099 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-2
+2026-05-04 10:08:39,100 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-49
+2026-05-04 10:08:39,100 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-49 sampler: POST /api/payment
+2026-05-04 10:08:39,100 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-21
+2026-05-04 10:08:39,100 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-3
+2026-05-04 10:08:39,100 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-3 sampler: POST /api/payment
+2026-05-04 10:08:39,100 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-36
+2026-05-04 10:08:39,100 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-49
+2026-05-04 10:08:39,102 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-36 sampler: POST /api/payment
+2026-05-04 10:08:39,102 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-3
+2026-05-04 10:08:39,103 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-44
+2026-05-04 10:08:39,103 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-44 sampler: POST /api/payment
+2026-05-04 10:08:39,103 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-41
+2026-05-04 10:08:39,103 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-41 sampler: POST /api/payment
+2026-05-04 10:08:39,103 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-36
+2026-05-04 10:08:39,103 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-33
+2026-05-04 10:08:39,103 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-33 sampler: POST /api/payment
+2026-05-04 10:08:39,103 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-44
+2026-05-04 10:08:39,103 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-40
+2026-05-04 10:08:39,103 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-40 sampler: POST /api/payment
+2026-05-04 10:08:39,104 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-5
+2026-05-04 10:08:39,104 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-5 sampler: POST /api/payment
+2026-05-04 10:08:39,104 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-8
+2026-05-04 10:08:39,104 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-8 sampler: POST /api/payment
+2026-05-04 10:08:39,104 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-41
+2026-05-04 10:08:39,104 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-33
+2026-05-04 10:08:39,105 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-28
+2026-05-04 10:08:39,105 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-28 sampler: POST /api/payment
+2026-05-04 10:08:39,105 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-40
+2026-05-04 10:08:39,105 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-12
+2026-05-04 10:08:39,105 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-12 sampler: POST /api/payment
+2026-05-04 10:08:39,106 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-20
+2026-05-04 10:08:39,106 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-20 sampler: POST /api/payment
+2026-05-04 10:08:39,106 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-10
+2026-05-04 10:08:39,106 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-5
+2026-05-04 10:08:39,106 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-8
+2026-05-04 10:08:39,106 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-10 sampler: POST /api/payment
+2026-05-04 10:08:39,108 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-28
+2026-05-04 10:08:39,108 INFO o.a.j.t.JMeterThread: Stopping: [AP3] APPEL BLOQUANT — POST /api/payment 4-15
+2026-05-04 10:08:39,108 WARN o.a.j.t.JMeterThread: Interrupting: [AP3] APPEL BLOQUANT — POST /api/payment 4-15 sampler: POST /api/payment
+2026-05-04 10:08:39,108 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-12
+2026-05-04 10:08:39,108 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-1
+2026-05-04 10:08:39,108 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-20
+2026-05-04 10:08:39,109 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-10
+2026-05-04 10:08:39,112 INFO o.a.j.t.JMeterThread: Thread finished: [AP3] APPEL BLOQUANT — POST /api/payment 4-15
+2026-05-04 10:08:39,113 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-1 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,114 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-10
+2026-05-04 10:08:39,114 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-10 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,117 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-1
+2026-05-04 10:08:39,117 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-10
+2026-05-04 10:08:39,117 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-3
+2026-05-04 10:08:39,118 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-3 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,120 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-4
+2026-05-04 10:08:39,120 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-3
+2026-05-04 10:08:39,120 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-9
+2026-05-04 10:08:39,120 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,120 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-4
+2026-05-04 10:08:39,120 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-9 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,121 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-5
+2026-05-04 10:08:39,121 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-5 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,121 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-9
+2026-05-04 10:08:39,121 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-2
+2026-05-04 10:08:39,123 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-2 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,123 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-5
+2026-05-04 10:08:39,128 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-7
+2026-05-04 10:08:39,128 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-2
+2026-05-04 10:08:39,129 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-7 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,131 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-8
+2026-05-04 10:08:39,131 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-8 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,132 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-7
+2026-05-04 10:08:39,133 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-8
+2026-05-04 10:08:39,133 INFO o.a.j.t.JMeterThread: Stopping: [AP4] FUITE MÉMOIRE — GET /api/stats 5-6
+2026-05-04 10:08:39,134 WARN o.a.j.t.JMeterThread: Interrupting: [AP4] FUITE MÉMOIRE — GET /api/stats 5-6 sampler: GET /api/stats (memory leak)
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-27
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-12
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-14
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-9
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-3
+2026-05-04 10:08:39,134 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,134 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,134 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-12
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-9
+2026-05-04 10:08:39,134 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Thread finished: [AP4] FUITE MÉMOIRE — GET /api/stats 5-6
+2026-05-04 10:08:39,134 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-3 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-15
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-24
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-16
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-5
+2026-05-04 10:08:39,135 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,135 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,135 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-24
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-5
+2026-05-04 10:08:39,136 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-15
+2026-05-04 10:08:39,136 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-3
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-14
+2026-05-04 10:08:39,134 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-27
+2026-05-04 10:08:39,135 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-28
+2026-05-04 10:08:39,135 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,137 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-28 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,137 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-16
+2026-05-04 10:08:39,137 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-6
+2026-05-04 10:08:39,137 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-6 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-8
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-1
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-20
+2026-05-04 10:08:39,138 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-20 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,138 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-28
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-8
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-6
+2026-05-04 10:08:39,138 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-21
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-1
+2026-05-04 10:08:39,138 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-21 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,138 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-20
+2026-05-04 10:08:39,139 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-30
+2026-05-04 10:08:39,139 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-26
+2026-05-04 10:08:39,139 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-10
+2026-05-04 10:08:39,139 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-10 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,139 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-21
+2026-05-04 10:08:39,139 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,141 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-7
+2026-05-04 10:08:39,142 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-7 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,142 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-11
+2026-05-04 10:08:39,142 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-11 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,142 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-22
+2026-05-04 10:08:39,142 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-4
+2026-05-04 10:08:39,143 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-2
+2026-05-04 10:08:39,143 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-2 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,143 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-19
+2026-05-04 10:08:39,143 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-25
+2026-05-04 10:08:39,143 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-25 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,146 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-10
+2026-05-04 10:08:39,148 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-18
+2026-05-04 10:08:39,149 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-29
+2026-05-04 10:08:39,149 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-29 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,139 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,143 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,150 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-4
+2026-05-04 10:08:39,150 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-30
+2026-05-04 10:08:39,150 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-25
+2026-05-04 10:08:39,150 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-26
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-11
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-2
+2026-05-04 10:08:39,151 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-17
+2026-05-04 10:08:39,150 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-7
+2026-05-04 10:08:39,151 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-17
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-23
+2026-05-04 10:08:39,151 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-22
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Stopping: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-13
+2026-05-04 10:08:39,151 WARN o.a.j.t.JMeterThread: Interrupting: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-13 sampler: GET /api/inventory (33% erreurs)
+2026-05-04 10:08:39,151 WARN o.a.j.t.JMeterThread: The delay timer was interrupted - probably did not wait as long as intended.
+2026-05-04 10:08:39,151 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-19
+2026-05-04 10:08:39,152 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-18
+2026-05-04 10:08:39,152 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-23
+2026-05-04 10:08:39,152 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-29
+2026-05-04 10:08:39,152 INFO o.a.j.t.JMeterThread: Thread finished: [AP5] ERREURS INTERMITTENTES — GET /api/inventory 6-13
+2026-05-04 10:08:39,152 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-05-04 10:08:39,154 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

@@ -1,0 +1,229 @@
+version: "3.9"
+
+# ═══════════════════════════════════════════════════════════════
+# Formation JMeter Avancé — Stack complète
+#
+# Services :
+#   ┌─ sqlserver   : SQL Server 2022 (base de données)
+#   ├─ init-db     : Initialisation de la BDD (puis s'arrête)
+#   ├─ app         : Application Spring Boot avec anti-patterns
+#   ├─ otel-collector : Collecteur OpenTelemetry (traces)
+#   ├─ prometheus  : Métriques
+#   ├─ loki        : Logs
+#   ├─ tempo       : Traces distribuées
+#   └─ grafana     : Visualisation (dashboards pré-configurés)
+#
+# URLs :
+#   App        → http://localhost:8080
+#   Grafana    → http://localhost:3000  (admin/admin)
+#   Prometheus → http://localhost:9090
+#   Loki       → http://localhost:3100
+#   Tempo      → http://localhost:3200
+# ═══════════════════════════════════════════════════════════════
+
+networks:
+  training-net:
+    driver: bridge
+
+volumes:
+  sqlserver-data:
+  prometheus-data:
+  grafana-data:
+
+services:
+
+  # ─────────────────────────────────────────────────────────────
+  # SQL Server 2022
+  # ─────────────────────────────────────────────────────────────
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Training@2024!"
+      MSSQL_PID: Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver-data:/var/opt/mssql
+    networks:
+      - training-net
+    healthcheck:
+      test: |
+        /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "Training@2024!" -Q "SELECT 1" -No -l 5
+      interval: 10s
+      timeout: 8s
+      retries: 15
+      start_period: 45s
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────────────────────
+  # Init DB : Exécute init.sql puis s'arrête
+  # ─────────────────────────────────────────────────────────────
+  init-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: init-db
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    volumes:
+      - ./sql/init.sql:/init.sql:ro
+      - ./sql/init-entrypoint.sh:/init-entrypoint.sh:ro
+    environment:
+      SA_PASSWORD: "Training@2024!"
+      SQLSERVER_HOST: "sqlserver"
+    entrypoint: ["/bin/bash", "/init-entrypoint.sh"]
+    networks:
+      - training-net
+    restart: "no"
+
+  # ─────────────────────────────────────────────────────────────
+  # OpenTelemetry Collector
+  # Doit démarrer AVANT l'app pour recevoir les traces dès le boot
+  # ─────────────────────────────────────────────────────────────
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.100.0
+    container_name: otel-collector
+    command: ["--config=/etc/otel/otel-collector-config.yml"]
+    volumes:
+      - ./observability/otel/otel-collector-config.yml:/etc/otel/otel-collector-config.yml:ro
+    ports:
+      - "4317:4317"   # OTLP gRPC (reçoit les traces de l'agent Java)
+      - "4318:4318"   # OTLP HTTP
+      - "8888:8888"   # Métriques du collecteur lui-même
+    networks:
+      - training-net
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────────────────────
+  # Loki — Agrégation des logs
+  # ─────────────────────────────────────────────────────────────
+  loki:
+    image: grafana/loki:3.0.0
+    container_name: loki
+    command: ["-config.file=/etc/loki/loki-config.yml"]
+    volumes:
+      - ./observability/loki/loki-config.yml:/etc/loki/loki-config.yml:ro
+    ports:
+      - "3100:3100"
+    networks:
+      - training-net
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────────────────────
+  # Tempo — Backend de traces distribuées
+  # ─────────────────────────────────────────────────────────────
+  tempo:
+    image: grafana/tempo:2.5.0
+    container_name: tempo
+    command: ["-config.file=/etc/tempo/tempo.yml"]
+    volumes:
+      - ./observability/tempo/tempo.yml:/etc/tempo/tempo.yml:ro
+    ports:
+      - "3200:3200"   # API Tempo (Grafana)
+      - "4320:4317"   # OTLP gRPC (reçoit les traces du collector)
+    networks:
+      - training-net
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────────────────────
+  # Prometheus — Métriques
+  # ─────────────────────────────────────────────────────────────
+  prometheus:
+    image: prom/prometheus:v2.51.2
+    container_name: prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--storage.tsdb.retention.time=24h"
+      - "--web.enable-remote-write-receiver"   # Pour Tempo RED metrics
+      - "--enable-feature=exemplar-storage"    # Pour les exemplars (lien traces↔métriques)
+    volumes:
+      - ./observability/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    ports:
+      - "9090:9090"
+    networks:
+      - training-net
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────────────────────
+  # Grafana — Dashboards & Visualisation
+  # Credentials : admin / admin
+  # ─────────────────────────────────────────────────────────────
+  grafana:
+    image: grafana/grafana:10.4.2
+    container_name: grafana
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_FEATURE_TOGGLES_ENABLE: "traceqlEditor tempoSearch"
+      GF_INSTALL_PLUGINS: ""
+    volumes:
+      - ./observability/grafana/provisioning:/etc/grafana/provisioning:ro
+      - grafana-data:/var/lib/grafana
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+      - loki
+      - tempo
+    networks:
+      - training-net
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────────────────────
+  # Application Spring Boot — Les anti-patterns !
+  # Dépend de : sqlserver (healthy) + init-db (completed) + otel-collector
+  # ─────────────────────────────────────────────────────────────
+  app:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    container_name: antipatterns-demo
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      init-db:
+        condition: service_completed_successfully
+      otel-collector:
+        condition: service_started
+      loki:
+        condition: service_started
+    environment:
+      # ── Base de données ──────────────────────────────────────
+      SA_PASSWORD: "Training@2024!"
+      SPRING_DATASOURCE_URL: "jdbc:sqlserver://sqlserver:1433;databaseName=TrainingDB;encrypt=false;trustServerCertificate=true"
+      SPRING_DATASOURCE_USERNAME: "sa"
+      SPRING_DATASOURCE_PASSWORD: "Training@2024!"
+
+      # ── Pool de connexions (volontairement sous-dimensionné) ─
+      SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE: "3"
+
+      # ── OpenTelemetry Tracing ────────────────────────────────
+      OTEL_SERVICE_NAME: "antipatterns-demo"
+      OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-collector:4317"
+      OTEL_EXPORTER_OTLP_PROTOCOL: "grpc"
+      OTEL_TRACES_EXPORTER: "otlp"
+      OTEL_METRICS_EXPORTER: "none"
+      OTEL_LOGS_EXPORTER: "none"
+      OTEL_PROPAGATORS: "tracecontext,baggage"
+
+      # ── Corrélation traces dans les logs ─────────────────────
+      MANAGEMENT_TRACING_SAMPLING_PROBABILITY: "1.0"   # 100% des traces (démo)
+
+      # ── JVM ──────────────────────────────────────────────────
+      JAVA_OPTS: "-Xms256m -Xmx512m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/tmp/heapdump.hprof"
+    ports:
+      - "8080:8080"
+    networks:
+      - training-net
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:8080/actuator/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
